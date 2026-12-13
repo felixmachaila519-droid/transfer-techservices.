@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Transfer TechServices</string>
+    <string name="acess_descricao">Lê e responde ao menu USSD do operador para fazer as transferências de megas pedidas pelo painel Tech Services. Não recolhe dados de outras apps.</string>
+</resources>
